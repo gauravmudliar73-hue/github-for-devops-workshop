@@ -10,3 +10,5 @@ git remote -v
 git push origin master/main
 git remote set-url origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git
 git remote add origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git
+
+this is some new changes
