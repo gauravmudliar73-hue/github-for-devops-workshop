@@ -6,9 +6,10 @@ git commit -m "added testing files"
 git restore testing.py
 rm testing.py
 ls
-git remote -v
-git push origin master/main
-git remote set-url origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git
-git remote add origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git
+git remote -v  - Displays the configured remote repository URLs for fetching and pushing.
+git push origin master/main - Uploads local commits to the remote main branch on GitHub.
+git remote set-url origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git - Changes the URL of an existing remote repository.
+git remote add origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git - Connects a local Git repository to a remote repository named origin
+git pull origin main - Downloads and integrates the latest changes from the remote main branch into the current local branch.
 
 this is some new changes
