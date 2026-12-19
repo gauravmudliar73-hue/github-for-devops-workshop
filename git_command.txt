@@ -1,0 +1,12 @@
+git init
+git status
+clear
+git add .
+git commit -m "added testing files"
+git restore testing.py
+rm testing.py
+ls
+git remote -v
+git push origin master/main
+git remote set-url origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git
+git remote add origin https://github.com/gauravmudliar73-hue/github-for-devops-workshop.git
